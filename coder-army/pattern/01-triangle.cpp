@@ -1,0 +1,17 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main()
+{
+    int rows;
+    cout << "enter the number of rows" << endl;
+    cin >> rows;
+    for (int i = 0; i <= rows; i++)
+    {
+        cout<<i<<" | ";
+        for (int j = 0; j < i; j++)
+        {
+            cout << "* ";
+        }
+        cout << endl;
+    }
+}
